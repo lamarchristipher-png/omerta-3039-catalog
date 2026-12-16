@@ -1021,6 +1021,28 @@
       border-color: var(--accent-lime);
     }
   </style>
+<style id="omerta-modal-scroll-fix">
+  .modal-panel,
+  .modal-content {
+    min-width: 0;
+    overflow-x: clip;
+  }
+  .modal-content {
+    overflow-y: auto;
+  }
+  .modal-content * {
+    max-width: 100%;
+    overflow-wrap: anywhere;
+  }
+  @media (min-width: 900px) {
+    .modal-panel {
+      overflow-y: hidden;
+    }
+    .modal-content {
+      max-height: calc(92vh - 66px);
+    }
+  }
+</style>
 </head>
 <body>
 
@@ -1176,7 +1198,7 @@
       googleSheetCsvUrl: "", // Paste published Google Sheets CSV URL for live mobile stock sync
       showPrices: true,
       hudDefaultOn: true,
-      assetVersion: "20261216003808",
+      assetVersion: "20261216004317",
       defaultPrintSpec: "Breathable 1-bit DTF halftone texture",
       defaultCareSpec: "Cold wash inside-out · Hang dry · Do not iron print",
       teeBundles: { single: 40, twinPack: 70, threePack: 99 }
