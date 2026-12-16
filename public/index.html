@@ -1029,6 +1029,7 @@
   }
   .modal-content {
     overflow-y: auto;
+    scrollbar-width: thin;
   }
   .modal-content * {
     max-width: 100%;
@@ -1036,7 +1037,21 @@
   }
   @media (min-width: 900px) {
     .modal-panel {
-      overflow-y: hidden;
+      overflow-y: hidden !important;
+      align-items: stretch;
+    }
+    .modal-media {
+      aspect-ratio: auto;
+      height: calc(92vh - 66px);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+    .modal-media img,
+    .modal-media img.lookbook-img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
     }
     .modal-content {
       max-height: calc(92vh - 66px);
@@ -1198,7 +1213,7 @@
       googleSheetCsvUrl: "", // Paste published Google Sheets CSV URL for live mobile stock sync
       showPrices: true,
       hudDefaultOn: true,
-      assetVersion: "20261216004751",
+      assetVersion: "20261216005211",
       defaultPrintSpec: "Breathable 1-bit DTF halftone texture",
       defaultCareSpec: "Cold wash inside-out · Hang dry · Do not iron print",
       teeBundles: { single: 40, twinPack: 70, threePack: 99 }
