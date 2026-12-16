@@ -1,4 +1,4 @@
-const CACHE_NAME = "omerta-3039-catalog-v20261216031538";
+const CACHE_NAME = "omerta-3039-catalog-v20261216032447";
 const CORE_ASSETS = [
   "./",
   "./index.html",
@@ -19,6 +19,7 @@ const IMAGE_ASSETS = [
   "./images/omr-04-tee-back.webp",
   "./images/omr-04-tee-detail.webp",
   "./images/omr-04-tee-front.webp",
+  "./images/omr-05-tee-back.webp",
   "./images/omr-07-tee-back.webp",
   "./images/omr-07-tee-front.webp"
 ];
