@@ -1,0 +1,63 @@
+[
+  {
+    "sku": "OMR-04-TEE",
+    "status": "live",
+    "graphicName": "Disappointed by Love Ones",
+    "name": "DISAPPOINTED BY LOVE ONES TEE",
+    "category": "shirts",
+    "preset": "TEE_270_HEAVY",
+    "colorway": "Heather Grey",
+    "price": 40,
+    "stock": {
+      "S": 2,
+      "M": 4,
+      "L": 3,
+      "XL": 2,
+      "2XL": 0
+    },
+    "description": "Heavyweight 270 GSM boxy tee featuring distressed MMMXXXIX chest typography and full-back 'Disappointed by Love Ones' cherub artwork in black and crimson.",
+    "placement": {
+      "front": "Distressed MMMXXXIX chest hit",
+      "back": "Disappointed by Love Ones cherub graphic ($30.39 tag)",
+      "sleeves": "Zero sleeve hits"
+    },
+    "printSpec": "Breathable 1-bit DTF halftone texture · Black & crimson ink",
+    "care": "Cold wash inside-out · Hang dry · Do not iron print",
+    "lookbookImage": "./images/omerta-3039-split.webp",
+    "availableAngles": [
+      "lookbook",
+      "front",
+      "back",
+      "detail"
+    ]
+  },
+  {
+    "sku": "OMR-07-TEE",
+    "status": "live",
+    "graphicName": "Loyalty Over Everything",
+    "name": "LOYALTY OVER EVERYTHING TEE",
+    "category": "shirts",
+    "preset": "TEE_270_HEAVY",
+    "colorway": "Heather Grey",
+    "price": 40,
+    "stock": {
+      "S": 0,
+      "M": 0,
+      "L": 3,
+      "XL": 2,
+      "2XL": 1
+    },
+    "description": "Heavyweight 270 GSM combed-jersey boxy tee in Heather Grey featuring bold '3039 // MMMXXXIX ARCHIVES' front chest print and full-back 'LOYALTY OVER EVERYTHING' skeleton-hand heart artwork in black and crimson.",
+    "placement": {
+      "front": "3039 // MMMXXXIX ARCHIVES distressed chest hit",
+      "back": "LOYALTY OVER EVERYTHING skeleton-heart graphic with chain borders & crimson MMMXXXIX hem hit",
+      "sleeves": "Zero sleeve hits"
+    },
+    "printSpec": "Breathable 1-bit DTF halftone texture · Black & crimson ink",
+    "care": "Cold wash inside-out · Hang dry · Do not iron print",
+    "availableAngles": [
+      "front",
+      "back"
+    ]
+  }
+]
