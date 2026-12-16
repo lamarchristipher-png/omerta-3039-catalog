@@ -1,4 +1,4 @@
-const CACHE_NAME = "omerta-3039-catalog-v20261215232804";
+const CACHE_NAME = "omerta-3039-catalog-v20261216003808";
 const CORE_ASSETS = [
   "./",
   "./index.html",
