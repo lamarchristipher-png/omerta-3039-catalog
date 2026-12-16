@@ -1,4 +1,4 @@
-const CACHE_NAME = "omerta-3039-catalog-v20261216023622";
+const CACHE_NAME = "omerta-3039-catalog-v20261216031449";
 const CORE_ASSETS = [
   "./",
   "./index.html",
@@ -14,6 +14,7 @@ const IMAGE_ASSETS = [
   "./images/dblo-back.webp",
   "./images/dblo-detailed.webp",
   "./images/dblo-front.webp",
+  "./images/heather-grey-heavyweight-boxy-t-shirt-back.webp",
   "./images/omerta-3039-split.webp",
   "./images/omr-04-tee-back.webp",
   "./images/omr-04-tee-detail.webp",
